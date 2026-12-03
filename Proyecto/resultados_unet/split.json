@@ -1,0 +1,54 @@
+{
+  "train": [
+    "4_A.png",
+    "8_A.png",
+    "3_A.png",
+    "2_A.png",
+    "9_A.png",
+    "7_A.png",
+    "1_A.png",
+    "12_A.png",
+    "5_A.png",
+    "13_A.png",
+    "14_A.png"
+  ],
+  "val": [
+    "10_A.png",
+    "11_A.png",
+    "6_A.png"
+  ],
+  "test": [
+    "12_A.png",
+    "1_A.png",
+    "3_A.png",
+    "5_A.png",
+    "2_A.png",
+    "7_A.png",
+    "14_A.png",
+    "8_A.png",
+    "4_A.png",
+    "6_A.png",
+    "13_A.png",
+    "11_A.png",
+    "9_A.png",
+    "10_A.png"
+  ],
+  "device": "cpu",
+  "args": {
+    "data_root": "C:\\Users\\RUDYARD\\Desktop\\Lab1\\claude version\\FIVES A Fundus Image Dataset for AI-based Vessel Segmentation",
+    "out": "C:\\Users\\RUDYARD\\Desktop\\Lab1\\resultados_unet",
+    "size": 512,
+    "n_train": 11,
+    "n_val": 3,
+    "n_test": 14,
+    "epochs": 50,
+    "bs": 4,
+    "lr": 0.0003,
+    "patience": 10,
+    "pretrained": false,
+    "weights": "resnet34-b627a593.pth",
+    "device": "cpu",
+    "workers": 0,
+    "seed": 42
+  }
+}
